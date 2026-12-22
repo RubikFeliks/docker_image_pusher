@@ -1,5 +1,4 @@
-node:24-alpine
-nainaigu/sqlserverhangfire:20210914002751
+rabbitmq:4.4.2-management
 docker.io/clamav/clamav:1.4
 docker.io/guacamole/guacd:1.6.0
 docker.io/library/nginx:1.28-alpine
